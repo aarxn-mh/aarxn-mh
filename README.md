@@ -2,9 +2,8 @@
 <h1 align="center">Hi, I'm Aarón Montalvo 👋</h1>
 
 <p align="center">
-  <strong>Computer Engineering Student | Software Development & IT</strong>
+  <strong>Computer Engineering Student at UASLP | Software Development & IT</strong>
 </p>
-
 <p align="center">
   San Luis Potosí, Mexico
 </p>
