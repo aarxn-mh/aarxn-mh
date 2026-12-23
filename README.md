@@ -65,13 +65,13 @@ I enjoy solving technical problems, building practical software solutions and co
 
 ## Featured projects
 
-### [Pizzas Nibiru](https://github.com/aarxn-mh/Pizzas-Nibiru)
+### [pizzas-nibiru](https://github.com/aarxn-mh/Pizzas-Nibiru)
 
 Full-stack web application for restaurant product browsing, shopping cart and order management.
 
 **Technologies:** Angular, TypeScript, Node.js, Express, MongoDB.
 
-### [Quick Notes](https://github.com/aarxn-mh/Ex.-3er.-Parcial---Escalables-notas-rapidas-)
+### [quick-notes](https://github.com/aarxn-mh/Ex.-3er.-Parcial---Escalables-notas-rapidas-)
 
 Web application for creating and managing personal notes through a REST API.
 
