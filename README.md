@@ -71,6 +71,15 @@ Full-stack web application for restaurant product browsing, shopping cart and or
 
 **Technologies:** Angular, TypeScript, Node.js, Express, MongoDB.
 
+### [tiny-lexical-syntax-analyzer](https://github.com/aarxn-mh/tiny-lexical-syntax-analyzer)
+
+Desktop application for lexical and syntax analysis of the
+TINY programming language, implementing finite automata,
+token recognition, LR parsing and error reporting.
+
+**Technologies:** C#, .NET, Windows Forms, finite automata,
+LR parsing algorithms.
+
 ### [quick-notes](https://github.com/aarxn-mh/Ex.-3er.-Parcial---Escalables-notas-rapidas-)
 
 Web application for creating and managing personal notes through a REST API.
